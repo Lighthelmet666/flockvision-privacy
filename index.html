@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FlockVision Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      line-height: 1.65;
+    }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-bottom: 0.25rem; }
+    .meta { opacity: 0.72; margin-top: 0; font-size: 0.95rem; }
+    code { font-size: 0.92em; padding: 0.1em 0.35em; border-radius: 4px; background: rgba(127,127,127,0.16); }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for FlockVision</h1>
+  <p class="meta">Package: <code>com.aistudio.platewatch.v8k2mr</code> &middot; Effective date: December 24, 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>FlockVision (&ldquo;the App&rdquo;) is a local-first vehicle and license plate vision utility for Android. We do not require accounts, do not run advertising SDKs, and do not operate a cloud database that receives your camera feed, sightings, or location history.</p>
+
+  <h2>2. Permissions We Request &amp; How They Are Used</h2>
+  <ul>
+    <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely for live on-device object detection, vehicle tracking, license plate optical character recognition (OCR), and saving user-initiated or auto-logged captures on your device.</li>
+    <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used solely when you choose to record local voice memos attached to a sighting.</li>
+    <li><strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> Used locally to compute GPS velocity for optical speed compensation and, if enabled in settings, to stamp coordinates onto saved sightings.</li>
+    <li><strong>Internet (<code>INTERNET</code>):</strong> Used to query public US Department of Transportation APIs (NHTSA and FMCSA) when VIN, vehicle make/model/recall, or USDOT lookups are triggered, and by bundled on-device machine-learning libraries for model management or library diagnostics.</li>
+  </ul>
+
+  <h2>3. On-Device Storage &amp; User Control</h2>
+  <p>Sightings, cropped vehicle and license plate images, voice memos, watchlists, patrol sessions, and settings are stored locally on your device inside the App&rsquo;s private storage (<code>platewatch.db</code>, preferences, and app capture files). You can delete individual sightings, clear all logs, configure automatic retention cleanup, or export/share logs (CSV, JSON, PDF, ZIP) at any time. Uninstalling the App removes its local data from your device (subject to Android backup settings if enabled on your device).</p>
+
+  <h2>4. Third-Party Services &amp; Public APIs</h2>
+  <ul>
+    <li><strong>Public US DOT APIs:</strong> When VIN, make/model, safety rating, recall, complaint, or USDOT carrier lookups run (automatically when enabled, or manually), the App sends the requested vehicle/VIN/USDOT identifier directly over HTTPS to <code>vpic.nhtsa.dot.gov</code>, <code>api.nhtsa.gov</code>, or <code>data.transportation.gov</code>. Those requests are governed by each agency&rsquo;s privacy policy.</li>
+    <li><strong>Google Play Services &amp; ML Kit:</strong> The App bundles Google ML Kit (object detection, image labeling, text recognition, and optional Android AICore/GenAI prompt) and Google Play Services Location. These Google SDKs may collect standard operational or diagnostic telemetry in accordance with <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>5. Data Sharing &amp; Retention</h2>
+  <p>FlockVision does not sell, rent, or transmit your personal data, sightings, photos, audio recordings, or GPS coordinates to developer-controlled servers. Data leaves your device only when you explicitly export/share a file, open an external public-records link (NICB, NHTSA, FMCSA SAFER, or Google Maps), or query the public APIs listed above.</p>
+
+  <h2>6. Children&rsquo;s Privacy</h2>
+  <p>FlockVision is intended for adult drivers and automotive/utility users and is not directed to children under 13.</p>
+
+  <h2>7. Lawful Use &amp; Disclaimer</h2>
+  <p>You are responsible for complying with applicable local, state, and federal laws regarding dash cameras, recording, privacy, and hands-free device operation. FlockVision is an independent application and is not affiliated with Flock Safety or any government or law enforcement agency.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Changes will be posted at this URL with an updated effective date.</p>
+
+  <h2>9. Contact</h2>
+  <p>If you have questions about this Privacy Policy, contact FlockVision at <a href="mailto:buehljoe@gmail.com">buehljoe@gmail.com</a>.</p>
+</body>
+</html>
